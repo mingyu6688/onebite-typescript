@@ -1,0 +1,11 @@
+{
+  "name": "section1",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@types/node": "22"
+  },
+  "devDependencies": {}
+}
